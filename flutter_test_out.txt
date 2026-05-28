@@ -1,0 +1,3 @@
+00:00 +0: loading E:/autojobmail-master/autojobmail-master/test/widget_test.dart
+00:00 +0: App loads successfully
+00:00 +1: All tests passed!
